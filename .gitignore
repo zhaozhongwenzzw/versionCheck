@@ -10,6 +10,11 @@ dist/
 build/
 *.tsbuildinfo
 
+# Playground projects dependencies and builds
+playground/*/node_modules/
+playground/*/dist/
+playground/*/build/
+
 # Version file (generated during build)
 version.json
 
